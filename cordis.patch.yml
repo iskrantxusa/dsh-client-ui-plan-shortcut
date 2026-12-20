@@ -1,0 +1,6 @@
+# Bundle patch: insert the client-plugin row when this package is installed as a
+# bundle in `dsh.profile.bundles`. The row names this same package; its host half
+# is empty and its browser half is served from lib/client.js.
+- insert:
+    - id: ui-plan-shortcut
+      name: dsh-client-ui-plan-shortcut
